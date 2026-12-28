@@ -1,0 +1,34 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3kd0gwfm-w7nu.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/3n_q2-5y9w6ev.js"
+c:"/_next/static/chunks/1hhu65sxuzen8.js"
+d:"/_next/static/chunks/36qias0dlj80h.js"
+e:"/_next/static/chunks/1znnwjv2a-8ht.js"
+f:"/_next/static/chunks/0mhy078_u-cr4.js"
+10:"/_next/static/chunks/0rx6mlnlaurwo.js"
+11:I[22016,["$b","$c","$d","$e","$f","$10"],""]
+12:I[5014,["$b","$c","$d","$e","$f","$10"],"default"]
+13:I[65254,["$b","$c","$d","$e","$f","$10"],"default"]
+14:I[97367,["$4"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$4"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$4"],"$1a"]
+1c:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section",null,{"className":"studio relative overflow-hidden pt-[76px]","children":["$","div",null,{"className":"mx-auto max-w-7xl px-5 sm:px-8 grid items-center gap-12 py-14 sm:py-16 lg:py-24 ","children":[["$","div",null,{"className":"max-w-2xl","children":[["$","nav",null,{"aria-label":"Breadcrumb","className":"rise mb-9 text-sm text-muted","style":{"--i":0},"children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1.5","children":[["$","li",null,{"children":["$","$L11",null,{"href":"/ar/","className":"transition-colors hover:text-ink","children":"الرئيسية"}]}],[["$","li","تواصل معنا",{"className":"flex items-center gap-1.5","children":[["$","$L12",null,{"icon":{"name":"chevron-right","size":24,"node":[["path",{"d":"m9 18 6-6-6-6","key":"mthhwq"}]]},"className":"arrow opacity-50","size":14}],["$","span",null,{"aria-current":"page","className":"font-medium text-ink-2","children":"تواصل معنا"}]]}]]]}]}],["$","h1",null,{"className":"h-display rise text-[2.75rem] sm:text-6xl lg:text-[4.1rem]","style":{"--i":2},"children":"لنتحدّث عن مشروعك"}],"$undefined",["$","p",null,{"className":"rise mt-6 text-lg leading-relaxed text-pretty text-muted","style":{"--i":4},"children":"أخبرنا بما تحتاجه."}],"$undefined"]}],"$undefined"]}]}],["$","section",null,{"className":"py-16 sm:py-24","children":["$","div",null,{"className":"mx-auto max-w-7xl px-5 sm:px-8 ","children":[["$","div",null,{"id":"form","className":"card scroll-mt-28 p-7 sm:p-10 max-w-4xl","children":[["$","h2",null,{"className":"text-2xl font-semibold tracking-tight text-ink","children":"أرسل رسالة"}],["$","div",null,{"className":"mt-8","children":["$","$L13",null,{"t":{"label":"تواصل معنا","title":"لنتحدّث عن مشروعك","lead":"أخبرنا بما تحتاجه.","formTitle":"أرسل رسالة","name":"الاسم الكامل","email":"البريد الإلكتروني","organization":"الجهة (اختياري)","topic":"الموضوع","topics":{"software":"الخدمات البرمجية","hardware":"الخدمات العتادية","rosbeacon":"ROSBeacon","tinkorio":"Tinkorio","other":"أخرى"},"message":"الرسالة","send":"إرسال الرسالة","sending":"جارٍ الإرسال…","sent":"شكرًا لك. تم إرسال رسالتك.","error":"حدث خطأ ما. يرجى المحاولة مرة أخرى أو التواصل معنا بطريقة أخرى.","notConnected":"نموذج التواصل غير جاهز بعد. يرجى المحاولة لاحقًا.","detailsTitle":"بيانات التواصل","emailLabel":"البريد الإلكتروني","phoneLabel":"الهاتف","addressLabel":"العنوان","socialLabel":"وسائل التواصل الاجتماعي","callTitle":"احجز مكالمة","callText":"اختر الوقت الذي يناسبك.","callButton":"اختر موعدًا"},"endpoint":null}]}]]}],null]}]}]],[["$","script","script-0",{"src":"/_next/static/chunks/0rx6mlnlaurwo.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$9"}}]]
+2:[["children",{"s":"contact","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":[]},"h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8f9fa","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#141518","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تواصل معنا · Invixus"}],["$","meta","1",{"name":"description","content":"أخبرنا بما تحتاجه."}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L1c","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$9"}},"u":"$@1e","b":"tZKAU3azf4oOOtV_RQmnO"}
+16:null
+1e:true
+9:300
+9:C
+7:"$undefined"
+1d:"$undefined"
+17:"$undefined"
